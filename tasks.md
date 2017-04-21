@@ -29,6 +29,7 @@
 
 ## 報告
 - [ ] まとめページ作成(Facebookページでよい)
+  - https://www.facebook.com/CivicHackNight/
 - [ ] 入門者卓FAQ更新
 - [ ] 上級者卓まとめ作成
 

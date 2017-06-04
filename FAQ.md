@@ -27,8 +27,8 @@ A. はい。できるだけ1人技術者を混ぜてアイデアをまとめて�
 ## Q. オープンデータってなんですか？
 A. 行政などが持つ、自由に使えるデータのことです。著作権までは放棄していないことが多いです。
 
-## Q. Civic Hack Nightなどのイベントは、フェイスブックから参加申請できるんですか？
-A. できます。[Code for Kanazawa](https://www.facebook.com/groups/200623153433673/events/)にて該当イベントごとに興味あり、参加予定、などの選択ができます。Facebook外にも宣伝するため、[connpass](https://cfk.connpass.com)というサービスでも募集しています。
+## Q. Civic Hack NightなどのイベントはFacebookから参加申請できるんですか？
+A. できます。[Code for Kanazawa](https://www.facebook.com/pg/CodeForKanazawa/events/)にて該当イベントごとに興味あり、参加予定、などの選択ができます。Facebook外にも宣伝するため[connpass](https://cfk.connpass.com)というサービスでも募集しています。
 
 ## Q. 5374(ゴミなし)アプリは、Apple Storeから入手できますか？
 A. はい。
